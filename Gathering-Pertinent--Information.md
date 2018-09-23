@@ -36,3 +36,8 @@ As cargo warehouse load transfers (picking up appropriate, placing at absolute d
 Human labour in the cargo warehouse using different tools like
 base semi auto, twist locks, mode block, hanging stacker, lashing rods, turnbuckle and bottle screw, spammer is the ultimate and best solution for the problem.
 
+![fig3](https://user-images.githubusercontent.com/42280081/45931548-324cfb80-bf8d-11e8-9642-6b9cef9224a7.PNG)
+
+
+A reach stacker is a vehicle used for intermodal cargo container in small terminal or medium sized ports. Stackers are able to transport a container short distance very quickly. Stackers have flexibility and higher stacking and storage capacity compared to others. There are also empty stackers to handle empty containers quickly and efficiently .
+
