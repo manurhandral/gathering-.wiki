@@ -49,3 +49,7 @@ Side loaders are a specialized machine for long or awkward loads this machine ha
 ![fig5](https://user-images.githubusercontent.com/42280081/45931743-c28c4000-bf8f-11e8-8570-e4bcd47546d2.PNG)
 
 A side loaders does exactly what its name suggests. It loads and unloads from the side of the machine. A side loader’s forks are located on its side through which we can pick the objects easily.
+
+![fig6](https://user-images.githubusercontent.com/42280081/45931808-ae950e00-bf90-11e8-9cf5-0013d688fc3a.PNG)
+
+These cranes are especially used for container handling. These cranes are fitted with spreaders that can be adjusted for twenty foot, forty foot, forty five foot containers. Some of them can also be adjusted for twin lift.
