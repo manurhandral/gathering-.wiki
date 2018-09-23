@@ -41,3 +41,8 @@ base semi auto, twist locks, mode block, hanging stacker, lashing rods, turnbuck
 
 A reach stacker is a vehicle used for intermodal cargo container in small terminal or medium sized ports. Stackers are able to transport a container short distance very quickly. Stackers have flexibility and higher stacking and storage capacity compared to others. There are also empty stackers to handle empty containers quickly and efficiently .
 
+![fig4](https://user-images.githubusercontent.com/42280081/45931670-d6837200-bf8e-11e8-9601-0921027d6c80.PNG)
+
+Side loaders are not as standard as forklifts .
+Side loaders are a specialized machine for long or awkward loads this machine handle different types of loads or combination of different equipment .
+
