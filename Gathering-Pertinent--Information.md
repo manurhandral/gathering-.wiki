@@ -31,3 +31,8 @@ our problem, to update the device in modern ways and etc…
 2) Existing solutions to the problem
 As cargo warehouse load transfers (picking up appropriate, placing at absolute desired place) is a complex process, only humans mind power is best to handle all that.
 
+![fig2](https://user-images.githubusercontent.com/42280081/45931500-915e4080-bf8c-11e8-95fe-688ba3d902dc.PNG)
+
+Human labour in the cargo warehouse using different tools like
+base semi auto, twist locks, mode block, hanging stacker, lashing rods, turnbuckle and bottle screw, spammer is the ultimate and best solution for the problem.
+
