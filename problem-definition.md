@@ -1,0 +1,13 @@
+![obg](https://user-images.githubusercontent.com/42280081/45931014-3d039280-bf85-11e8-81cd-899f86d918ff.PNG)
+![obg answers](https://user-images.githubusercontent.com/42280081/45931026-63c1c900-bf85-11e8-931b-dc11b509776c.PNG)
+![obg ans 2](https://user-images.githubusercontent.com/42280081/45931038-72a87b80-bf85-11e8-8831-568612f2206a.PNG)
+![basic survey](https://user-images.githubusercontent.com/42280081/45931049-8ce25980-bf85-11e8-8577-d7c9db187985.PNG)
+![identity clients obj](https://user-images.githubusercontent.com/42280081/45931061-bd29f800-bf85-11e8-8458-e7309ed9c41d.PNG)
+![designed obj](https://user-images.githubusercontent.com/42280081/45931071-f06c8700-bf85-11e8-8a53-ca4a11f0fa36.PNG)
+![rank the obj](https://user-images.githubusercontent.com/42280081/45931080-0712de00-bf86-11e8-9347-80b4228084cc.PNG)
+![pro def 1](https://user-images.githubusercontent.com/42280081/45931091-59ec9580-bf86-11e8-9539-e1a87569a035.PNG)
+![identity constraints](https://user-images.githubusercontent.com/42280081/45931105-8b656100-bf86-11e8-8be0-9a65e7171346.PNG)
+![pro def 2](https://user-images.githubusercontent.com/42280081/45931110-97e9b980-bf86-11e8-985c-4c3309575b08.PNG)
+![establish functions](https://user-images.githubusercontent.com/42280081/45931115-a2a44e80-bf86-11e8-9082-e2a484bc4799.PNG)
+
+![pro def 3](https://user-images.githubusercontent.com/42280081/45931133-e5662680-bf86-11e8-95f3-4aa5d4707033.PNG)
