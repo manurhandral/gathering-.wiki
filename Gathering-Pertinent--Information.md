@@ -60,3 +60,38 @@ The entire structure is usually wheeled the supporting , structure of an crane i
 e).Robotic arm:-
 A robotic arm is a type of mechanical arm usually programmable with similar functions to a human arm; the arm may be the total of the mechanism or maybe part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion or translational displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the manipulator is called the end effect and it is analogous to the human hand.
 Most 3D vision been picking application are complex and require vision consultants to program and setup the application.
+
+![fig8](https://user-images.githubusercontent.com/42280081/45931865-ac7f7f00-bf91-11e8-853c-b6c5d3aa8d11.PNG)
+
+
+## 3).The Preferred Websites For DIY Projects are:-
+
+www.Quora.com
+
+www.Universal-Robots.com
+
+www.Slideshare.net
+
+www.scribd.com
+
+www.sciencedirect.com
+
+www.robotics.org
+
+www.msl.ri.cmu.edu
+
+www.elprocus.com
+
+www.bastiansolutions.com
+
+www.mechatronics.com
+
+www.youtube.com
+
+www.edgefx.in
+
+www.engineersgarage.com
+
+www.robots.com
+
+www.ipfonline.com
