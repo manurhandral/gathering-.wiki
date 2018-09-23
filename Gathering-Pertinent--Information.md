@@ -46,3 +46,6 @@ A reach stacker is a vehicle used for intermodal cargo container in small termin
 Side loaders are not as standard as forklifts .
 Side loaders are a specialized machine for long or awkward loads this machine handle different types of loads or combination of different equipment .
 
+![fig5](https://user-images.githubusercontent.com/42280081/45931743-c28c4000-bf8f-11e8-8570-e4bcd47546d2.PNG)
+
+A side loaders does exactly what its name suggests. It loads and unloads from the side of the machine. A side loader’s forks are located on its side through which we can pick the objects easily.
