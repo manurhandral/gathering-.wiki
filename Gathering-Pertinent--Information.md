@@ -53,3 +53,10 @@ A side loaders does exactly what its name suggests. It loads and unloads from th
 ![fig6](https://user-images.githubusercontent.com/42280081/45931808-ae950e00-bf90-11e8-9cf5-0013d688fc3a.PNG)
 
 These cranes are especially used for container handling. These cranes are fitted with spreaders that can be adjusted for twenty foot, forty foot, forty five foot containers. Some of them can also be adjusted for twin lift.
+
+![fig7](https://user-images.githubusercontent.com/42280081/45931841-45fa6100-bf91-11e8-9a01-e3ab18cbd671.PNG)
+
+The entire structure is usually wheeled the supporting , structure of an crane is fixed in location ,a movable mountain structure is also have the wheels. They are also called portal cranes ,the “portal” being the empty space straddled by the gantry the term gantry cranes are often used inter chargeable , as both types of crane straddle their work load.
+e).Robotic arm:-
+A robotic arm is a type of mechanical arm usually programmable with similar functions to a human arm; the arm may be the total of the mechanism or maybe part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion or translational displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the manipulator is called the end effect and it is analogous to the human hand.
+Most 3D vision been picking application are complex and require vision consultants to program and setup the application.
