@@ -11,10 +11,23 @@ not solve all the problems.it requires every time updated according to requireme
 like automation, more durable, release more product at a time.
 Working principle of a robot
 Increase accuracy and reduce waste with a pick and place robot in your fulfilment centre to handle pick and place tasks. The UR robot can run most pick and place applications autonomously, allowing your business to handle inventory even when employees are not in their perspective works. The robot works by supplying electricity or by charging it. A collaborative robot arm used in respective pick and place task offers advantages in productivity and flexibility. programming and a fast average setup of robot arms ideal even for small volume production some sensors are used to sense and pick a coloured objects. The actuators are used for movement of the robot, arms and all required materials. Some program is to be setup for appropriate function of the robot.
-Advantages of pick and place robot
+
+## Advantages of pick and place robot
+
 1). It reduces the time consume and makes the labour work easy.
+
 2). It reduces the requirement of labours.
+
 3). It can be used by a normal person.
+
 4). Robot have movable arms, so it can pick objects from its far surroundings.
 
+
+![fig 1](https://user-images.githubusercontent.com/42280081/45931415-9c64a100-bf8b-11e8-995c-1940ce070efb.PNG)
+
+1) In the internet, other social and society observations we can search information like our daily needs ,construction of the devices solution of
+our problem, to update the device in modern ways and etc…
+
+2) Existing solutions to the problem
+As cargo warehouse load transfers (picking up appropriate, placing at absolute desired place) is a complex process, only humans mind power is best to handle all that.
 
